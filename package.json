@@ -1,0 +1,29 @@
+{
+  "name": "nesthing-legal-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic PII redaction, cryptographic audit receipts, and fail-closed HITL approval gate for Legal AI.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./packs/sg-my": "./src/packs/sg-my.ts",
+    "./packs/us-uk": "./src/packs/us-uk.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  },
+  "keywords": [
+    "legal-ai",
+    "pii-redaction",
+    "audit-trail",
+    "hitl",
+    "compliance",
+    "gdpr",
+    "pdpa",
+    "zero-trust"
+  ],
+  "dependencies": {}
+}
